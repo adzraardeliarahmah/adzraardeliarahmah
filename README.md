@@ -15,7 +15,6 @@
 <p align="left">
 <a href="https://linkedin.com/in/adzra ardelia rahmah" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="adzra ardelia rahmah" height="30" width="40" /></a>
 <a href="https://instagram.com/adzraardeliaa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="adzraardeliaa" height="30" width="40" /></a>
-<a href="https://www.topcoder.com/members/15730" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" alt="15730" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
